@@ -1,28 +1,19 @@
-Mov.IA - Imersão Dev com Google Gemini.
+# Mov.IA — catálogo de filmes, séries e novelas
 
+Projeto da Imersão Dev com Google Gemini. A interface organiza o catálogo de entretenimento por categoria e oferece busca por títulos. A recomendação personalizada por IA é uma ideia para evolução.
 
-Bem-vindo ao Mov.IA, o lugar onde você encontra recomendações incríveis de filmes, séries e novelas! 🍿 Quer um blockbuster de ação ou um drama emocionante? Nós temos tudo. Ainda estamos trabalhando para implementar a nossa IA, mas já tem muito conteúdo bacana por aqui! 🚀
+A navegação e as interações ficam em [script.js](script.js).
 
-✨ Funcionalidades
-Barra de Pesquisa: Encontre seus filmes e séries favoritos rapidamente. Só digitar, clicar em pesquisar e pronto! 🎯
-Filtro por Gênero: Quer algo específico? Use os filtros de gênero e ache o que combina com o seu humor! 🎬
-Cartões Interativos: Clique em um cartão de filme para ver a sinopse e mais informações! 📖
-Avaliações: Deixe sua nota para os filmes e ajude outros usuários a encontrar os melhores títulos! ⭐⭐⭐⭐⭐
+## Executar localmente
 
-💻 Como Rodar
-1- Clone este repositório:
-git clone https://github.com/seuusuario/movia.git
-2- Abra o arquivo index.html no seu navegador favorito.
-3- Divirta-se com as recomendações de filmes!
-🤖 Em Breve...
-Sugestões de Filmes por IA: Um assistente inteligente que vai recomendar filmes personalizados de acordo com o seu gosto!
-Mais Gêneros e Filtros: Estamos sempre adicionando novos conteúdos e funcionalidades!
-🤝 Contribuindo
-Tem ideias ou quer melhorar o app? Sinta-se à vontade para fazer um fork do repositório e enviar um pull request! Vamos juntos tornar o Mov.IA ainda melhor. 🙌
+Na raiz do projeto, inicie um servidor estático com Python 3:
 
-Aproveite sua busca por filmes! 🎬
+```sh
+python -m http.server 8000
+```
 
+Abra http://localhost:8000 no navegador.
 
+## Publicação na Vercel
 
-
-
+Importe o repositório, use a raiz como diretório do projeto e selecione o preset **Other**. Deixe o comando de build vazio e use `.` como diretório de saída. O arquivo de entrada é [index.html](index.html).
